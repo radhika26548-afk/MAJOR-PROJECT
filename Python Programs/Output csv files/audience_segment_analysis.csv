@@ -1,0 +1,5 @@
+target_audience,facebook_conversion_rate_mean,facebook_conversion_rate_std,facebook_conversion_rate_count,facebook_ctr_mean,facebook_cost_per_click_mean,facebook_ad_conversions_sum,facebook_cost_per_ad_sum,cost_per_acquisition
+Cold_Audience,4.716,1.04,480,2.579,2.063,1478,76194.31,51.552307171853855
+Lookalike_Audience,5.353,1.152,217,2.715,2.063,817,36304.72,44.43662178702571
+Retargeting,9.221,1.75,129,3.111,1.755,1052,21616.65,20.548146387832702
+Warm_Audience,6.633,1.371,374,2.783,1.956,1821,60533.08,33.241669412410765

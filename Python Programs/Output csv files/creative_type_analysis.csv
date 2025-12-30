@@ -1,0 +1,5 @@
+creative_type,facebook_conversion_rate_mean,facebook_conversion_rate_std,facebook_conversion_rate_count,facebook_ctr_mean,facebook_cost_per_click_mean,facebook_ad_conversions_sum,facebook_cost_per_ad_sum,cost_per_acquisition
+Carousel_Image,6.903,1.906,365,2.582,2.022,1725,55810.77,32.35406956521739
+Long_Video,6.247,1.831,123,2.942,2.159,666,25218.18,37.865135135135134
+Short_Video,4.74,1.353,252,3.154,1.888,977,43732.0,44.76151484135107
+Static_Image,5.681,1.699,460,2.544,1.993,1800,69887.81,38.82656111111111
